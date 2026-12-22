@@ -2,3 +2,7 @@ eventsHeldUrl: assets/img/eventos_realizados/
 eventsHeldCarouselUrl: assets/img/eventos_realizados/carousel/
 nextEvents: assets/img/proximos_eventos/
 whoAre: assets/img/quienes_somos/
+empty_next_events_text: "En este momento no hay eventos próximos. Vuelve pronto para conocer las próximas actividades."
+# Usa "none" o el nombre del archivo ubicado en assets/img/proximos_eventos/empty_events/.
+empty_next_events_img: none
+empty_next_events_video: none

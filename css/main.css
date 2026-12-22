@@ -89,6 +89,9 @@ textarea {
    ========================================================================== */
 
 .header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
   background-color: #e20613;
   color: white;
 }
@@ -98,7 +101,7 @@ textarea {
   padding: 8px;
 }
 .header .title {
-  font-family: 'IM Fell Double Pica', serif;
+  font-family: 'Montserrat', sans-serif;
   font-size: 1.4em;
 }
 

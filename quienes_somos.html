@@ -1,16 +1,17 @@
 ---
 layout: default
 title: Quienes somos
+description: Conoce la Asociación Akorcheas, su equipo y su labor para impulsar la música en la Sierra Oeste de Madrid.
 legend: image
 relativePath:
 ---
 
-<h3 class="pg-title">Quienes somos</h3>
+<h1 class="pg-title">Quienes somos</h1>
 {% include image_legend.html %}
 {% for text in site.data.who_are %}
 <div class="pb-4">
   <div class="post title-border family-oswald container-fluid d-flex flex-column">
-    <h3 class="my-4">{{ text.title }}</h3>
+    <h2 class="my-4">{{ text.title }}</h2>
     <div class="d-flex flex-column justify-content-start family-montserrat">
       {% if text.paragraphs %}
         {% for paragraph in text.paragraphs %}
@@ -35,7 +36,7 @@ relativePath:
   </div>
 </div>
 {% endfor %}
-<h3 class="my-4 text-center family-oswald">EQUIPO ORGANIZADOR AKORCHEAS:</h3>
+<h2 class="my-4 text-center family-oswald">EQUIPO ORGANIZADOR AKORCHEAS:</h2>
 {% for personDetail in site.data.board %}
   {% include person.html person = personDetail %}
 {% endfor %}

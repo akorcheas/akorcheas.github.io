@@ -1,17 +1,23 @@
 ---
 layout: default
 title: Eventos Realizados
+description: Repaso de conciertos, encuentros y actividades organizados por la Asociación Akorcheas.
 legend: image-page
 relativePath:
 ---
-<h3 class="pg-title">Eventos realizados</h3>
+<h1 class="pg-title">Eventos realizados</h1>
 <p class="text-center">Por orden de más reciente a más antiguo</p>
 {% include image_legend.html %}
 {% for item in site.data.events_held %}
   <div class="pb-4">
     <div class="post title-border family-oswald container-fluid d-flex flex-column">
-      <h3 class="my-4">{{ item.title }}</h3>
-      {% include image_link.html image = item %}
+      <h2 class="my-4">{{ item.title }}</h2>
+      {% case item.typeMedia %}
+        {% when "image" %}
+          {% include image_link.html image = item %}
+        {% when "video" %}
+          {% include video.html video = item %}
+      {% endcase %}
     </div>
   </div>
 {% endfor %}

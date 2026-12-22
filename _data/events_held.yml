@@ -1,9 +1,19 @@
+- title: Apertura Sala Oeste Chapinería 10/05/2025
+  eventId: salaoeste
+  alt: Imagen Sala Oeste del 10/05/2025
+  elementAnimation: salaoeste
+  iconColor: color-white
+  typeLink: none
+  typeMedia: video
+  numberPictures: 0
+  numberVideos: 0
 - title: Concierto 28/04/2023
   eventId: live_2023-04-28
   alt: Imagen concierto del 28/04/2023
   elementAnimation: live_2023-03-25
   iconColor: color-white
   typeLink: imageLink
+  typeMedia: image
   numberPictures: 0
   numberVideos: 0
 - title: Concierto 25/03/2023
@@ -12,6 +22,7 @@
   elementAnimation: live_2023-03-25
   iconColor: color-white
   typeLink: imageLink
+  typeMedia: image
   numberPictures: 0
   numberVideos: 0
 - title: Concierto 11/03/2023
@@ -20,6 +31,7 @@
   elementAnimation: live_2023-03-11
   iconColor: color-white
   typeLink: imageLink
+  typeMedia: image
   numberPictures: 0
   numberVideos: 0
 - title: Concierto en vivo 25/02/2023
@@ -28,6 +40,7 @@
   alt: Imagen concierto en vivo 25/02/2023
   elementAnimation: live_2023-02-25
   iconColor: color-white
+  typeMedia: image
   detailComments:
   - 🎶🎙RITHM AND BLUES EN LA FAMILIA! 🎺🎸
   - "Tras el exitazo del primer concierto en esta sala, volvemos a La Familia en Navas del Rey con un estupendo trío de versiones de rhythm and blues: THE TIME! 🎸🎸"
@@ -41,6 +54,7 @@
   alt: Imagen concierto en vivo 12/02/2023
   elementAnimation: live_2023-02-12
   iconColor: color-white
+  typeMedia: image
   detailComments:
     - El pasado 12 de febrero de 2023, tuvimos el honor de poder ver a  tres grandes coml Smiling Jack Smith, David Gwynn y David Herrington en el Bar Cinema de Chapinería.
     - Gracias a todxs los que vinisteis a disfrutarlo! Fue un concierto muy especial, todos disfrutamos muchísimo y los músicos se fueron felices y agradeciendo el calor recibido por parte de todos los asistentes.
@@ -55,6 +69,7 @@
   alt: Imagen Jam del 14/01/2023
   elementAnimation: jam_2023-01-28
   iconColor: color-white
+  typeMedia: image
   detailComments:
   numberPictures: 0
 - title: Concierto en vivo 14/01/2023
@@ -63,6 +78,7 @@
   alt: Imagen concierto en vivo 14/01/2023
   elementAnimation: live_2023-01-14
   iconColor: color-white
+  typeMedia: image
   detailComments:
     - Desde aquí, agradeceros a todxs los asistentes al concierto, a Elena and Brothers y a La Familia, que confió en la asociación para dar su primer concierto...
     - Todxs hicisteis que fuera un exitazo!
@@ -73,6 +89,7 @@
   elementAnimation: icon2
   iconColor: color-white
   alt: Imagen Jam 10 Diciembre 2022
+  typeMedia: image
   detailComments:
     - La jam session ha sido un exitazo… Gracias a ti!
     - Esa noche lo pasamos realmente bien en la segunda Jam Session organizada por Akorcheas Asociación Musical en Espacio Sin Antena !!!
@@ -85,6 +102,7 @@
   elementAnimation: icon3
   iconColor: color-white
   alt: Imagen Sesión dj 24 Setiembre 2022
+  typeMedia: image
   detailComments:
     - Akorcheas Asociación Musical también colaboró con el Ayuntamiento de Chapinería con motivo de sus fiestas patronales 2022, organizando una pinchada para toda la familia de la DJ internacional María Türme, que nos ofreció una velada de Balkan, ska y electro swing inolvidable.
   numberPictures: 6
@@ -94,6 +112,7 @@
   elementAnimation: icon4
   iconColor: color-white
   alt: Imagen Jam 10 Setiembre 2022
+  typeMedia: image
   detailComments:
     - La presentación de la Asociación Akorcheas en la Aldea del Fresno fue inmejorable.  Una espectacular Jam Session en Sin Antena Espacio Alternativo.
     - En ella participaron numerosos artistas locales como Marisa Cortés, Iovis, Fokin Combo,  Diana Curtido y un sinfín de músicos y cantantes que crearon una velada absolutamente creativa y repleta de la mejor música en directo.
@@ -104,6 +123,7 @@
   elementAnimation: icon5
   iconColor: color-white
   alt: Imagen Concierto 3 Julio 2022
+  typeMedia: image
   detailComments:
     - La presentación de la Asociación Akorcheas en la Aldea del Fresno fue inmejorable.  Una espectacular Jam Session en Sin Antena Espacio Alternativo.
     - En ella participaron numerosos artistas locales como Marisa Cortés, Iovis, Fokin Combo,  Diana Curtido y un sinfín de músicos y cantantes que crearon una velada absolutamente creativa y repleta de la mejor música en directo.
@@ -114,6 +134,7 @@
   elementAnimation: icon6
   iconColor: color-white
   alt: Imagen Concierto 25 Junio 2022
+  typeMedia: image
   detailComments:
     - El veinticinco de junio de 2022,  Akorcheas organizó su evento de presentación en colaboración con el Ayuntamiento de Chapinería, promoviendo un festival de día, con motivo de la apertura de la piscina municipal.
     - Desde las 12 del mediodía, actuaron Plan de Fuga con sus mejores versiones de rock; el grupo local Fokin Combo y los cabezas de cartel, Hijos de King Kong, que nos hicieron popular a base del mejor ska.
