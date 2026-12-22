@@ -48,7 +48,7 @@
          },
  
          'expiresIn': 30,
-         'buttonBgColor': '#d35400',
+         'buttonBgColor': '#fe0404',
          'buttonTextColor': '#fff',
          'noticeBgColor': '#000',
          'noticeTextColor': '#fff',

@@ -12,6 +12,7 @@ defaults:
       path: ""
     values:
       layout: "default"
+      image: /icon.png
 
 # Google Analytics
 google_analytics: G-LFPH5PBPH7
@@ -22,14 +23,14 @@ plugins:
   - jekyll-seo-tag
 
 
-title: Asociación Arkorcheas
+title: Asociación Akorcheas
 lang: es_ES
 email: arkorcheas@almadetuz.com
 description: >- # this means to ignore newlines until "baseurl:"
-  Amor por musicarme y danzar la vida
+  Asociación musical sin ánimo de lucro que impulsa la música, la cultura y el encuentro vecinal en la Sierra Oeste de Madrid.
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "https://akorcheas.org/index.html" # the base hostname & protocol for your site, e.g. http://example.com
-logo: assets/images/icon.png
+url: "https://akorcheas.org" # the base hostname & protocol for your site, e.g. http://example.com
+logo: /icon.png
 
 # twitter_username: almadetuz
 # instagram_username: amanda_tuz

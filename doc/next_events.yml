@@ -1,0 +1,23 @@
+
+- title: Apertura Sala Oeste Chapinería 10/05/2025
+  logo: salaoeste
+  eventId: salaoeste
+  noImage: true
+  date: 10/05/2025
+  messages:
+    - text: 💥 Desde Akorcheas os presentamos la apertura de la Sala Oeste en Chapinería! 💥
+      class: text-center family-montserrat mb-4
+    - text: Sala Oeste es un espacio cultural abierto que impulsa la creatividad, la colaboración y el intercambio de ideas.
+      class: text-center family-montserrat mb-4
+    - text: Más que un lugar, es una comunidad donde personas de todas las edades pueden proponer, crear y participar en diversas actividades.
+      class: text-center family-montserrat mb-4
+    - text: Se organizan mediante Círculos Colaborativos, fomentando el trabajo en equipo, la autonomía y la participación activa.
+      class: text-center family-montserrat mb-4
+    - text: Cultura, creatividad y comunidad en un mismo lugar.
+      class: text-center family-montserrat mb-4
+  altLogo: Logo Sala Oeste
+  link: https://www.salaoeste.com/
+  elementAnimation: icon1
+  iconColor: color-white
+  typeLink: imageLink
+  video: salaoeste_v1

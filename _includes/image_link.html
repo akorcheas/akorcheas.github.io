@@ -13,10 +13,11 @@
     {% else %}
       {% assign imageFolder = site.data.constants.eventsHeldUrl %}
   {% endcase %}
+    {% capture imageUrl %}{{ page.relativePath }}{{ imageFolder }}{{ include.image.eventId }}.jpg{% endcapture %}
+    {% if include.image.typeLink != 'none' %}
     <span id="{{ include.image.elementAnimation }}"
           class="op-0 position-absolute"
           onmouseover="enableAnimation('#{{ include.image.elementAnimation }}', 'fadeInUp')">
-      {% capture imageUrl %}{{ page.relativePath }}{{ imageFolder }}{{ include.image.eventId }}.jpg{% endcapture %}
       {% capture pageUrl %}pages/{{ include.image.eventId }}.html{% endcapture %}
       {% if include.image.typeLink == 'pageLink' and page.pageType != 'detail'%}
         <a class="{{ include.image.iconColor }}" target="_self" href="{{ pageUrl }}">
@@ -28,10 +29,13 @@
         </a>
       {% endif %}
     </span>
+  {% endif %}
     <img class="mx-auto img-fluid col-8"
         alt="{{ include.image.alt }}"
         src="{{ imageUrl }}"
-        onmouseover="enableAnimation('#{{ include.image.elementAnimation }}', 'fadeInUp')"
-        onmouseleave="disableAnimation('#{{ include.image.elementAnimation }}', 'fadeInUp')">
+        {% if include.image.typeLink != 'none' %}
+          onmouseover="enableAnimation('#{{ include.image.elementAnimation }}', 'fadeInUp')"
+          onmouseleave="disableAnimation('#{{ include.image.elementAnimation }}', 'fadeInUp')"
+        {% endif %}>
   </div>
 {% endif %}

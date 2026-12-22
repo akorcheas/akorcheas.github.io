@@ -1,41 +1,62 @@
 ---
 layout: default
 title: Próximos eventos
+description: Consulta los próximos eventos y actividades musicales de Akorcheas en la Sierra Oeste de Madrid.
 legend: image
 relativePath:
 ---
 
-<h3 class="pg-title">Próximos eventos</h3>
-{% include image_legend.html %}
-<div class="pb-4">
-  <div class="post container-fluid d-flex flex-column">
-    <h4 class="text-center">Estate atento a los próximos eventos!!!</h4>
-    <h5 class="text-center mb-4">No olvides q puedes contactarnos para recibir noticias de akorcheas o asociarte en la sección de
-        <a href="contacto.html">contacto</a>
-    </h5>
-    <h5 class="text-center family-montserrat">Desde Akorcheas empezamos fuerte el año nuevo... </h5>
-    <div class="text-center mb-4">
-      Calendario eventos: {% for event in site.data.next_events %}
-                            {% if forloop.length > 0 %}
-                              <a href="#{{ event.eventId }}">{{event.date}}</a>
-                              {% unless forloop.last %},{% endunless %}
-                            {% endif %}
-                          {% endfor %}
+<h1 class="pg-title">Próximos eventos</h1>
+{% assign nextEvents = site.data.next_events %}
+{% assign nextEventCount = nextEvents | size %}
+{% if nextEventCount == 0 %}
+  <div class="pb-4">
+    <div class="post container-fluid d-flex flex-column align-items-center">
+      <p class="post-paragraph text-center">{{ site.data.constants.empty_next_events_text }}</p>
+      {% assign emptyEventsFolder = site.data.constants.nextEvents | append: "empty_events/" %}
+      {% assign emptyEventsImage = site.data.constants.empty_next_events_img %}
+      {% if emptyEventsImage and emptyEventsImage != "none" %}
+        <img class="img-fluid my-3" src="{{ page.relativePath }}{{ emptyEventsFolder }}{{ emptyEventsImage | escape }}" alt="Imagen de próximos eventos">
+      {% endif %}
+      {% assign emptyEventsVideo = site.data.constants.empty_next_events_video %}
+      {% if emptyEventsVideo and emptyEventsVideo != "none" %}
+        <video class="col-10 my-3" controls playsinline preload="metadata">
+          <source src="{{ page.relativePath }}{{ emptyEventsFolder }}{{ emptyEventsVideo | escape }}" type="video/mp4">
+          Tu navegador no puede reproducir este vídeo.
+        </video>
+      {% endif %}
     </div>
   </div>
-  {% assign logoFolder = site.data.constants.nextEvents %}
-  {% for event in site.data.next_events %}
-    <div id="{{ event.eventId }}" class="pb-4">
-      <div class="post title-border{% if event.logo %}-logo{% endif %} family-oswald container-fluid d-flex flex-column">
-        {% capture logoUrl %}{{ page.relativePath }}{{ logoFolder }}logos/{{ event.logo }}{% endcapture %}
-        <div class="d-flex flex-row justify-content-start my-4">{% if event.logo %}<img class="logo me-2" alt="{{event.altLogo}}" src="{{logoUrl}}.png">{% endif %}<h3 class="my-0">{{event.title}}</h3></div>
-        {% for eventMessage in event.messages %}
-          <h5 class="{{eventMessage.class}}">{{eventMessage.text}}</h5>
-        {% endfor %}
-        {%if event.noImage != true %}{% include image_link.html image = event %}{% endif %}
-        {% if event.link %}<div class="container-fluid d-flex flex-row justify-content-center my-2"><a class="link" href="{{event.link}}" target="_blank">{{event.link}}</a></div>{% endif %}
-        {% if event.video %}{% include video.html video = event %}{% endif %}
+{% else %}
+  {% include image_legend.html %}
+  <div class="pb-4">
+    <div class="post container-fluid d-flex flex-column">
+      <h2 class="text-center">Estate atento a los próximos eventos!!!</h2>
+      <h3 class="text-center mb-4">No olvides q puedes contactarnos para recibir noticias de akorcheas o asociarte en la sección de
+          <a href="contacto.html">contacto</a>
+      </h3>
+      <h3 class="text-center family-montserrat">Desde Akorcheas empezamos fuerte el año nuevo... </h3>
+      <div class="text-center mb-4">
+        Calendario eventos: {% for event in nextEvents %}
+                              <a href="#{{ event.eventId }}">{{event.date}}</a>
+                              {% unless forloop.last %},{% endunless %}
+                            {% endfor %}
       </div>
     </div>
-  {% endfor %}
-</div>
+    {% assign logoFolder = site.data.constants.nextEvents %}
+    {% for event in nextEvents %}
+      <div id="{{ event.eventId }}" class="pb-4">
+        <div class="post title-border{% if event.logo %}-logo{% endif %} family-oswald container-fluid d-flex flex-column">
+          {% capture logoUrl %}{{ page.relativePath }}{{ logoFolder }}logos/{{ event.logo }}{% endcapture %}
+          <div class="d-flex flex-row justify-content-start my-4">{% if event.logo %}<img class="logo me-2" alt="{{event.altLogo}}" src="{{logoUrl}}.png">{% endif %}<h2 class="my-0">{{event.title}}</h2></div>
+          {% for eventMessage in event.messages %}
+            <h4 class="{{eventMessage.class}}">{{eventMessage.text}}</h4>
+          {% endfor %}
+          {%if event.noImage != true %}{% include image_link.html image = event %}{% endif %}
+          {% if event.link %}<div class="container-fluid d-flex flex-row justify-content-center my-2"><a class="link" href="{{event.link}}" target="_blank" rel="noopener noreferrer">{{event.link}}</a></div>{% endif %}
+          {% if event.video %}{% include video.html video = event %}{% endif %}
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+{% endif %}
